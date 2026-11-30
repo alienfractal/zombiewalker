@@ -1,0 +1,9 @@
+{
+  "name": "zombie-runner-map",
+  "displayName": "Zombie Runner Map",
+  "description": "Edit Zombie Runner character maps as Aseprite tilemaps.",
+  "version": "1.0.0",
+  "contributes": {
+    "scripts": [{ "path": "./zombie_runner_map.lua" }]
+  }
+}

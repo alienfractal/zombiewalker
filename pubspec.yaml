@@ -1,0 +1,27 @@
+name: zombie_runner
+description: A skeleton descends into the underworld to find Boris.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  audioplayers: 6.5.1
+  flutter:
+    sdk: flutter
+  flame: 1.30.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: 2.4.14
+  flutter_gen_runner: 5.12.0
+
+flutter:
+  assets:
+    - gametile-1-1-small.png
+    - assets/audio/
+    - assets/images/skeleton/
+    - assets/maps/graveyard.txt
